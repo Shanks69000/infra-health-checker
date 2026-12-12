@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T08:50:47.457506+00:00",
+  "timestamp": "2026-12-12T05:01:35.859654+00:00",
   "total": 8,
   "passed": 8,
   "failed": 0,
@@ -10,7 +10,7 @@
       "target": "https://github.com",
       "expected_status": 200,
       "actual_status": 200,
-      "response_time": 0.193,
+      "response_time": 0.105,
       "pass": true
     },
     {
@@ -19,7 +19,7 @@
       "target": "https://hub.docker.com",
       "expected_status": 200,
       "actual_status": 200,
-      "response_time": 0.15,
+      "response_time": 0.153,
       "pass": true
     },
     {
@@ -28,7 +28,7 @@
       "target": "https://registry.terraform.io",
       "expected_status": 200,
       "actual_status": 200,
-      "response_time": 0.094,
+      "response_time": 0.071,
       "pass": true
     },
     {
@@ -36,7 +36,7 @@
       "type": "tls",
       "target": "github.com:443",
       "expiry": "2027-01-27T23:59:59+00:00",
-      "days_left": 47,
+      "days_left": 46,
       "pass": true
     },
     {
@@ -44,21 +44,21 @@
       "type": "tls",
       "target": "hub.docker.com:443",
       "expiry": "2027-03-09T13:49:47+00:00",
-      "days_left": 88,
+      "days_left": 87,
       "pass": true
     },
     {
       "name": "GitHub SSH",
       "type": "tcp",
       "target": "github.com:22",
-      "response_time": 0.033,
+      "response_time": 0.02,
       "pass": true
     },
     {
       "name": "Google DNS",
       "type": "tcp",
       "target": "8.8.8.8:53",
-      "response_time": 0.012,
+      "response_time": 0.002,
       "pass": true
     },
     {
@@ -66,7 +66,7 @@
       "type": "dns",
       "target": "github.com",
       "expected_ip": null,
-      "resolved_ip": "140.82.113.3",
+      "resolved_ip": "140.82.114.3",
       "pass": true
     }
   ]
