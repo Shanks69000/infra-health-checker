@@ -1,16 +1,16 @@
 # Infrastructure Health Report
 
-**Date** : 2026-12-29T01:27:41.219730+00:00
+**Date** : 2026-12-29T14:29:37.414947+00:00
 
 **Résultat** : 8/8 checks OK
 
 | Check | Type | Cible | Statut | Détail |
 |---|---|---|---|---|
-| GitHub | http | https://github.com | ✅ | HTTP 200 — 0.284s |
-| Docker Hub | http | https://hub.docker.com | ✅ | HTTP 200 — 0.236s |
-| Terraform Registry | http | https://registry.terraform.io | ✅ | HTTP 200 — 0.13s |
+| GitHub | http | https://github.com | ✅ | HTTP 200 — 0.025s |
+| Docker Hub | http | https://hub.docker.com | ✅ | HTTP 200 — 0.19s |
+| Terraform Registry | http | https://registry.terraform.io | ✅ | HTTP 200 — 0.145s |
 | GitHub TLS | tls | github.com:443 | ✅ | Expire dans 88 jours |
-| Docker Hub TLS | tls | hub.docker.com:443 | ✅ | Expire dans 70 jours |
-| GitHub SSH | tcp | github.com:22 | ✅ | 0.039s |
-| Google DNS | tcp | 8.8.8.8:53 | ✅ | 0.011s |
-| GitHub DNS | dns | github.com | ✅ | Résolu: 140.82.114.3 |
+| Docker Hub TLS | tls | hub.docker.com:443 | ✅ | Expire dans 69 jours |
+| GitHub SSH | tcp | github.com:22 | ✅ | 0.002s |
+| Google DNS | tcp | 8.8.8.8:53 | ✅ | 0.005s |
+| GitHub DNS | dns | github.com | ✅ | Résolu: 172.139.64.112 |
